@@ -73,7 +73,7 @@ Installation and Usage
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/olympiad-analysis.git
+git clone https://github.com/ssiriusss/olympiad-analysis.git
 cd olympiad-analysis
 
 Install dependencies:
@@ -168,7 +168,7 @@ Project Deliverables
 
 Клонирование репозитория:
 
-git clone https://github.com/YOUR_USERNAME/olympiad-analysis.git
+git clone https://github.com/ssiriusss/olympiad-analysis.git
 cd olympiad-analysis
 
 Установка зависимостей:
