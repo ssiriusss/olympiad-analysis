@@ -1,0 +1,15 @@
+data/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+!presentation/
+!presentation/*.pdf
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
